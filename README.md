@@ -72,27 +72,40 @@ A full-stack stock market analysis application built with Python, FastAPI, SQLit
 
 Stock-Market-Data-Analyzer/
 
-├── api/                    # FastAPI application
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ api/                    # FastAPI application
 
-├── apps/
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ apps/
 
-│   └── web/                # Next.js frontend
+Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ web/                # Next.js frontend
 
-├── data/                   # Sample CSV data
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ data/                   # Sample CSV data
 
-├── db/                     # SQLite database and operations
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ db/                     # SQLite database and operations
 
-├── docs/                   # Technical documentation
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ docs/                   # Technical documentation
 
-├── jobs/                   # Scheduled automation jobs
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ jobs/                   # Scheduled automation jobs
 
-├── src/                    # Analysis and business logic
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ src/                    # Analysis and business logic
 
-├── tests/                  # Automated tests
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ tests/                  # Automated tests
 
-├── .gitignore
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ .gitignore
 
-├── README.md
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ README.md
 
-└── requirements.txt
+Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ requirements.txt
 
+
+## Dashboard Screenshot
+
+Explore the stock Market Data Analyzer dashboard
+
+### 1. Main dashboard
+![Main Dashboard](images/dashboard1.png)
+
+### 2. Stock Analysis
+![Stock Analysis](images/dashboard2.png)
+
+### 3. Portfolio Management
+![Portfolio Management](images/dashboard3.png)
