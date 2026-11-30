@@ -97,11 +97,11 @@ Stock-Market-Data-Analyzer/
 Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ requirements.txt
 
 
-## Dashboard Screenshot
+## Dashboard Screenshots
 
-Explore the stock Market Data Analyzer dashboard
+Explore the Stock Market Data Analyzer dashboard.
 
-### 1. Main dashboard
+### 1. Main Dashboard
 ![Main Dashboard](images/dashboard1.png)
 
 ### 2. Stock Analysis
