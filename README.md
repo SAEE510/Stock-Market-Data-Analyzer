@@ -96,6 +96,8 @@ Stock-Market-Data-Analyzer/
 
 Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ requirements.txt
 
+```
+
 
 ## Dashboard Screenshots
 
