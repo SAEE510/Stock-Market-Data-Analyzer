@@ -71,30 +71,18 @@ A full-stack stock market analysis application built with Python, FastAPI, SQLit
 ```text
 
 Stock-Market-Data-Analyzer/
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ api/                    # FastAPI application
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ apps/
-
-Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ web/                # Next.js frontend
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ data/                   # Sample CSV data
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ db/                     # SQLite database and operations
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ docs/                   # Technical documentation
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ jobs/                   # Scheduled automation jobs
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ src/                    # Analysis and business logic
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ tests/                  # Automated tests
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ .gitignore
-
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ README.md
-
-Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ requirements.txt
+├── api/                 # FastAPI application
+├── apps/
+├── web/                 # Next.js frontend
+├── data/                # Sample CSV data
+├── db/                  # SQLite database and operations
+├── docs/                # Technical documentation
+├── jobs/                # Scheduled automation jobs
+├── src/                 # Analysis and business logic
+├── tests/               # Automated tests
+├── .gitignore
+├── README.md
+└── requirements.txt
 
 ```
 
